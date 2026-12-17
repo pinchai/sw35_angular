@@ -2,12 +2,22 @@
      style="width: 100%; border-radius: 12px; overflow: hidden;">
 
   <!-- Product Image -->
-  <div class="position-relative bg-light">
+  <div
+    class="position-relative bg-light"
+  >
     <img
       src="{{ product.image }}"
       class="card-img-top"
       alt="{{ product.title }}"
       style="height: 220px; object-fit: contain;"
+      [routerLink]="['/product-detail']"
+      [queryParams]="{
+        image: product.image,
+        title: product.title,
+        price: product.price,
+        category: product.category,
+        description: product.description,
+      }"
     >
 
     <!-- Discount Badge -->
@@ -51,7 +61,7 @@
           {{ product.price | currency }}
         </h5>
         <h5 class="fw-bold text-primary mb-0">
-          {{ product.price | toKhr}}៛
+          {{ product.price | toKhr }}៛
         </h5>
       </div>
 

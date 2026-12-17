@@ -36,4 +36,8 @@ export const routes: Routes = [
     path: 'checkout',
     component: CheckoutComponent,
   },
+  {
+    path: 'product-detail',
+    component: ProductDetailComponent,
+  },
 ];

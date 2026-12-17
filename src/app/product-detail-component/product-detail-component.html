@@ -1,1 +1,189 @@
-<p>product-detail-component works!</p>
+<!-- Product Detail -->
+<section class="container py-5">
+
+  <!-- Breadcrumb -->
+  <nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item">
+        <a routerLink="/">Home</a>
+      </li>
+      <li class="breadcrumb-item">
+        <a routerLink="/product">Products</a>
+      </li>
+      <li class="breadcrumb-item active">
+        Product Detail
+      </li>
+    </ol>
+  </nav>
+
+  <div class="row g-5">
+
+    <!-- Product Image -->
+    <div class="col-lg-6">
+      <div class="card border-0 shadow-sm">
+        <div class="position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-3">
+            20% OFF
+          </span>
+
+          <img
+            src="{{ image }}"
+            class="img-fluid rounded"
+            alt="{{ title }}"
+            style="width: 100%; height: 480px; object-fit: contain;"
+          >
+        </div>
+      </div>
+
+      <!-- Thumbnail Images -->
+      <div class="row g-3 mt-2">
+        <div class="col-3">
+          <img src="{{ image }}"
+               class="img-fluid rounded border"
+               alt="{{ title }}">
+        </div>
+        <div class="col-3">
+          <img src="{{ image }}"
+               class="img-fluid rounded border"
+               alt="{{ title }}">
+        </div>
+        <div class="col-3">
+          <img src="{{ image }}"
+               class="img-fluid rounded border"
+               alt="{{ title }}">
+        </div>
+        <div class="col-3">
+          <img src="{{ image }}"
+               class="img-fluid rounded border"
+               alt="{{ title }}">
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Information -->
+    <div class="col-lg-6">
+
+      <span class="badge bg-primary mb-3">Electronics</span>
+
+      <h2 class="fw-bold mb-3">{{ title }}</h2>
+
+
+      <!-- Price -->
+      <div class="mb-4">
+        <span class="text-primary fw-bold fs-2">{{ price | currency }}</span>
+        <span class="text-muted text-decoration-line-through ms-2">
+          {{ price | currency }}
+        </span>
+        <span class="badge bg-danger ms-2">Save 20%</span>
+      </div>
+
+      <hr>
+
+      <!-- Description -->
+      <h5 class="fw-bold">Product Description</h5>
+      <p class="text-muted">
+        {{ description }}
+      </p>
+
+      <hr>
+
+
+      <!-- Buttons -->
+      <div class="d-flex gap-2 flex-wrap">
+
+        <button class="btn btn-primary btn-lg px-4"
+        >
+          <i class="bi bi-cart-plus me-2"></i>
+          Add to Cart
+        </button>
+
+        <button class="btn btn-outline-danger btn-lg">
+          <i class="bi bi-heart"></i>
+        </button>
+
+      </div>
+
+      <div class="mt-4 text-muted">
+        <small>
+          <i class="bi bi-shield-check me-2"></i>
+          Secure Payment
+        </small>
+        <br>
+        <small>
+          <i class="bi bi-truck me-2"></i>
+          Fast Delivery
+        </small>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Related Products -->
+  <div class="mt-5">
+
+    <h3 class="fw-bold mb-4">Related Products</h3>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://placehold.co/400x300?text=Speaker"
+               class="card-img-top" alt="Speaker">
+          <div class="card-body">
+            <h6 class="fw-bold">Bluetooth Speaker</h6>
+            <p class="text-primary fw-bold mb-2">$29.99</p>
+            <button class="btn btn-outline-primary btn-sm w-100"
+                    routerLink="/product/2">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://placehold.co/400x300?text=Mouse"
+               class="card-img-top" alt="Mouse">
+          <div class="card-body">
+            <h6 class="fw-bold">Wireless Mouse</h6>
+            <p class="text-primary fw-bold mb-2">$19.99</p>
+            <button class="btn btn-outline-primary btn-sm w-100">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://placehold.co/400x300?text=Keyboard"
+               class="card-img-top" alt="Keyboard">
+          <div class="card-body">
+            <h6 class="fw-bold">Mechanical Keyboard</h6>
+            <p class="text-primary fw-bold mb-2">$39.99</p>
+            <button class="btn btn-outline-primary btn-sm w-100">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="https://placehold.co/400x300?text=Smart+Watch"
+               class="card-img-top" alt="Smart Watch">
+          <div class="card-body">
+            <h6 class="fw-bold">Smart Watch</h6>
+            <p class="text-primary fw-bold mb-2">$59.99</p>
+            <button class="btn btn-outline-primary btn-sm w-100">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
